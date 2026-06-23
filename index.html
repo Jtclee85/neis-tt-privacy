@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 — 학교일정 입력 도우미</title>
+<style>
+  :root { --ink:#1f2933; --muted:#5b6b7a; --line:#e3e8ee; --accent:#0f766e; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    color:var(--ink); line-height:1.75; background:#f7f9fb;
+  }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:18px; margin-bottom:32px; }
+  h1 { font-size:1.6rem; margin:0 0 8px; }
+  .meta { color:var(--muted); font-size:.9rem; }
+  h2 { font-size:1.15rem; margin:34px 0 10px; padding-top:6px; }
+  p, li { font-size:1rem; }
+  ul { padding-left:1.2em; }
+  li { margin:4px 0; }
+  .box {
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 18px; margin:14px 0;
+  }
+  a { color:var(--accent); }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+  strong { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>개인정보처리방침</h1>
+    <div class="meta">서비스명: 학교일정 입력 도우미 (커스텀 GPT)<br>
+    운영자: 이진복 (인천해원초등학교 교사) · 시행일: 2026년 6월 23일</div>
+  </header>
+
+  <p>본 방침은 인천해원초등학교 교직원의 학교 일정 관리를 돕기 위해 운영되는 커스텀 GPT
+  ‘학교일정 입력 도우미’(이하 ‘본 서비스’)가 이용자의 정보를 어떻게 처리하는지를 설명합니다.
+  본 서비스는 <strong>인천해원초등학교 교직원의 내부 업무용</strong>으로만 제공됩니다.</p>
+
+  <h2>1. 처리하는 정보</h2>
+  <p>본 서비스는 별도의 회원가입을 받지 않으며, 다음의 정보만을 처리합니다.</p>
+  <ul>
+    <li>이용자가 일정 등록을 위해 입력한 내용: <strong>날짜, 행사·일정 제목, 카테고리, 시간</strong></li>
+    <li>이용자가 분석을 위해 붙여넣은 공문·안내문·메시지의 본문 내용</li>
+  </ul>
+  <p>본 서비스는 이름, 연락처, 주민등록번호 등 이용자를 식별하기 위한 개인정보를 별도로
+  수집하거나 저장하지 않습니다.</p>
+
+  <h2>2. 처리 목적</h2>
+  <p>처리된 정보는 오직 다음 목적에만 사용됩니다.</p>
+  <ul>
+    <li>입력·분석된 일정을 운영자가 관리하는 학교 일정표(Google 스프레드시트의 월간·주간 시트)에 기록</li>
+    <li>해당 일정을 운영자가 관리하는 Google 캘린더에 등록·동기화</li>
+  </ul>
+
+  <h2>3. 정보의 전송 및 저장</h2>
+  <p>이용자가 입력한 일정 정보는 본 서비스에 연결된 Google Apps Script 웹 애플리케이션으로
+  전송되어, 운영자가 관리하는 Google 스프레드시트 및 Google 캘린더에 기록됩니다.
+  본 서비스는 이를 위한 <strong>별도의 데이터베이스나 외부 저장소를 두지 않으며</strong>,
+  처리 결과는 학교 일정표 문서 및 캘린더에 일정 항목의 형태로만 남습니다.</p>
+
+  <h2>4. 제3자 서비스 이용</h2>
+  <p>본 서비스는 다음 외부 플랫폼 위에서 동작하며, 해당 플랫폼의 데이터 처리는 각 사업자의
+  정책을 따릅니다.</p>
+  <ul>
+    <li><strong>OpenAI(ChatGPT)</strong> — 본 서비스는 ChatGPT의 커스텀 GPT 형태로 제공됩니다.
+    이용자의 대화 내용 처리에는 OpenAI의 개인정보처리방침이 적용됩니다.</li>
+    <li><strong>Google(스프레드시트·캘린더·Apps Script)</strong> — 일정 기록 및 저장에 이용되며,
+    Google의 개인정보처리방침이 적용됩니다.</li>
+  </ul>
+
+  <h2>5. 보관 및 파기</h2>
+  <p>일정 정보는 학교 업무 목적상 필요한 기간 동안 학교 일정표와 캘린더에 보관됩니다.
+  잘못 등록되었거나 더 이상 필요하지 않은 일정은 운영자가 해당 시트 또는 캘린더에서
+  직접 삭제할 수 있습니다.</p>
+
+  <h2>6. 보안</h2>
+  <p>일정 기록 요청은 인증 토큰을 통해 검증되며, 허가되지 않은 요청은 처리되지 않습니다.
+  본 서비스의 연결 설정 및 토큰은 운영자가 관리합니다.</p>
+
+  <h2>7. 민감정보 입력에 관한 주의</h2>
+  <div class="box">
+    본 서비스는 학교 일정 관리를 위한 도구입니다. 학생·학부모의 이름 등 식별 가능한
+    개인정보나 민감정보는 일정 등록에 필요하지 않으므로 <strong>입력하지 않기를 권장</strong>합니다.
+    필요한 경우에도 식별을 최소화한 형태(예: 학년·반 단위)로 입력하시기 바랍니다.
+  </div>
+
+  <h2>8. 이용자의 권리</h2>
+  <p>이용자(교직원)는 자신이 등록한 일정의 열람·수정·삭제를 학교 일정표와 캘린더에서 직접
+  수행할 수 있으며, 처리에 관한 문의를 아래 연락처로 요청할 수 있습니다.</p>
+
+  <h2>9. 방침의 변경</h2>
+  <p>본 방침은 관련 기능이나 정책 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해
+  공지합니다.</p>
+
+  <h2>10. 문의처</h2>
+  <p>본 서비스 및 개인정보 처리에 관한 문의는 아래로 연락해 주시기 바랍니다.</p>
+  <div class="box">
+    운영자: 이진복 (인천해원초등학교 교사)<br>
+    이메일: <a href="mailto:jbeduwork@gmail.com">jbeduwork@gmail.com</a>
+  </div>
+
+  <footer>
+    본 개인정보처리방침은 2026년 6월 23일부터 시행됩니다.
+  </footer>
+</div>
+</body>
+</html>
